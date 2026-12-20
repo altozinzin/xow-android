@@ -1,0 +1,4 @@
+# Keep LF line endings (shell scripts, init files and key layouts need them)
+* text=auto eol=lf
+*.png binary
+*.bin binary
