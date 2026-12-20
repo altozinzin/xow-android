@@ -1,0 +1,34 @@
+# xow settings, copied to /data/local/xow/xow.conf
+# Read when xow starts: reboot the box to apply changes.
+# (Avoid "stop xow": Android 10 init kills it with SIGKILL, which can wedge
+# the USB host of some boxes until the next power cycle.)
+# Lines starting with # are ignored. Remove the # in front of a line to use it.
+
+# Strength of every vibration, in percent (0 to 400, default 100).
+# Android 10 and older always ask for 75 % power: 133 brings that to 100 %.
+#XOW_RUMBLE_GAIN=100
+
+# Turns the quick on/off vibration patterns of Android 10 apps (Moonlight)
+# into a steady vibration of the intended strength (1 = on, 0 = off).
+#XOW_RUMBLE_SMOOTHING=1
+
+# Plays each vibration as soon as Android sends it and refuses to keep it
+# on the device (1 = on, 0 = off). Keep it on: with 0, turning a controller
+# off after it vibrated can freeze boxes running Linux older than 4.15.
+#XOW_RUMBLE_PLAY_ON_UPLOAD=1
+
+# Copies part of the grip vibration to the impulse triggers, in percent
+# (0 to 100, default 0 = triggers only vibrate on direct request).
+#XOW_TRIGGER_RUMBLE=0
+
+# Also reports the analog triggers as L2/R2 buttons (1 = on, 0 = off).
+#XOW_TRIGGER_BUTTONS=1
+
+# Brightness of the Xbox button's LED (0 to 32, default 20).
+#XOW_LED_BRIGHTNESS=20
+
+# Port of the local control interface (127.0.0.1 only, UDP), 0 disables it.
+#XOW_CONTROL_PORT=20777
+
+# Pretends to be an Xbox 360 controller, for games that check the name.
+#XOW_COMPATIBILITY=0

@@ -1,0 +1,15 @@
+# xow: driver for the Xbox wireless adapter (dongle), Android version
+# Started once Android has booted, so a failure can't block the boot.
+# xow exits when the adapter is unplugged; init restarts it and it waits
+# for the adapter again.
+# Settings: /data/local/xow/xow.conf (see xow.conf.example), read at start.
+# Apply them with a reboot. Do not use "stop xow": on Android 10 it sends
+# SIGKILL, which skips the clean shutdown and can wedge the USB host.
+service xow /system/bin/logwrapper /system/bin/xow
+    user root
+    group root input usb uhid
+    seclabel u:r:su:s0
+    disabled
+
+on property:sys.boot_completed=1
+    start xow

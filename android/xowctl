@@ -1,0 +1,8 @@
+#!/system/bin/sh
+# Sends a command to xow's local control interface and prints the answer.
+#   xowctl list
+#   xowctl rumble all 40 40 20 20 500
+#   xowctl pair
+port=${XOW_CONTROL_PORT:-20777}
+[ $# -eq 0 ] && set -- help
+printf '%s' "$*" | nc -u -q 1 127.0.0.1 "$port"
