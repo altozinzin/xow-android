@@ -1,0 +1,43 @@
+# Key layout for Xbox wireless controllers driven by xow
+# xow gives its virtual controllers the version 0778, so Android picks this file
+# over the generic one and every control is mapped natively.
+#
+# Same mapping as Android's own Xbox One layouts, plus the digital
+# trigger buttons (BTN_TL2/BTN_TR2) xow reports next to the analog triggers.
+
+# Face buttons
+key 304   BUTTON_A
+key 305   BUTTON_B
+key 307   BUTTON_X
+key 308   BUTTON_Y
+
+# Bumpers and digital triggers
+key 310   BUTTON_L1
+key 311   BUTTON_R1
+key 312   BUTTON_L2
+key 313   BUTTON_R2
+
+# View, Menu and Xbox buttons
+# Generic.kcm turns BUTTON_MODE into HOME and BUTTON_SELECT into MENU
+# when the app in front doesn't use them
+key 314   BUTTON_SELECT
+key 315   BUTTON_START
+key 316   BUTTON_MODE
+
+# Stick clicks
+key 317   BUTTON_THUMBL
+key 318   BUTTON_THUMBR
+
+# Sticks
+axis 0x00 X flat 4096
+axis 0x01 Y flat 4096
+axis 0x03 Z flat 4096
+axis 0x04 RZ flat 4096
+
+# Analog triggers
+axis 0x02 LTRIGGER
+axis 0x05 RTRIGGER
+
+# D-pad
+axis 0x10 HAT_X
+axis 0x11 HAT_Y
