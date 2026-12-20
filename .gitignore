@@ -1,0 +1,9 @@
+internal/*
+firmware.sh
+xow.service
+xow
+*.d
+*.o
+.vscode/*
+android/out/
+*.bin
